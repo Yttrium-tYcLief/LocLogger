@@ -1,4 +1,4 @@
-## Interface: 30400
+## Interface: 11509, 16001, 20506, 38002, 40402, 50504
 ## Title: LocLogger
 ## Author: yttrium
 ## Notes: Periodically logs player coordinates

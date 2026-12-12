@@ -223,11 +223,11 @@ StaticPopupDialogs["LOCLOG_OUTPUT"] = {
     end,
 
     OnShow = function(self)
-        local data = self.text.text_arg1;
+        local data = self.Text.text_arg1;
         
-        self.editBox:SetText("\{"..data.."\}");
-        self.editBox:SetFocus();
-        self.editBox:HighlightText();
+        self.EditBox:SetText("\{"..data.."\}");
+        self.EditBox:SetFocus();
+        self.EditBox:HighlightText();
     end,
 
     whileDead = true,
